@@ -60,9 +60,11 @@ API's receipt rather than assuming an email arrived.
 ## Votes, people and playbooks
 
 Find the current record before changing it. A draft motion is not open voting
-and a closed ballot is not certification. A motion needs
-a simple majority and a vote is final unless the person asks for a different
-share to pass or for votes to be changeable; do not choose those for them.
+and a closed ballot is not certification. A motion
+passes with more votes in favor than against, and a vote is final once cast.
+When the person asks for a unanimous or written consent, or says every
+director has to approve, set `rules.passesWith` to `every_director`. Allow
+vote changes only when the person asks. Compass has no other share to pass.
 Use the operation's confirmation rules for votes, deletions, legal holds and
 organization email settings. Hand membership invitations and withdrawals to
 the person using the returned Compass link.
