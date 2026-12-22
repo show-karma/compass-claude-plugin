@@ -26,10 +26,11 @@ offer pasted notes or the platform's upload screen. Keep credentials and storage
 references out of the conversation.
 
 Read source status before asking the API to prepare minutes. Treat queued work
-as pending. Read the review list and the selected review's source and current
-version; do not assume a draft list without records means there are no drafts.
-Prepare a cited draft or revise the selected review through the discovered
-operations. Do not substitute the internal unattended extraction tools.
+as pending. Read the review list and the selected review's current version; do
+not assume a draft list without records means there are no drafts. Compass
+deletes a transcript or notes once its draft is written, so do not look for
+one. Revise the selected review through the discovered operations. Do not
+substitute the internal unattended extraction tools.
 
 Read back the saved review. Adoption needs the person's explicit action in
 Compass: request it when asked and return its review link. Emailing draft or
